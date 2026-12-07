@@ -1,0 +1,41 @@
+explicit_pair - 显式 (48,1) -> (60,1) 对照
+两次都带乐器号；验证键盘映射、样本选择和映射基音。
+
+call=00 logical=r0/t0 meta=row0/tick1 samples=20 pcm[first=0.250000 mean=0.250000 min=0.250000 max=0.250000] selected=0 start={0 0 continuous=0.000000} advance=167.260 actualSt=60.00 rounded=60
+  itVoice.voicer   pos{{0 0}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-5(0) }} delta{0} final{Linear{ Finetune:C-5(0) }} // itVoice.freq
+call=01 logical=r0/t1 meta=row0/tick2 samples=20 pcm[first=0.250000 mean=0.250000 min=0.250000 max=0.250000] selected=0 start={167 0.25999832 continuous=167.259998} advance=167.260 actualSt=60.00 rounded=60
+  itVoice.voicer   pos{{167 0.25999832}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-5(0) }} delta{0} final{Linear{ Finetune:C-5(0) }} // itVoice.freq
+call=02 logical=r0/t2 meta=row1/tick0 samples=20 pcm[first=0.250000 mean=0.250000 min=0.250000 max=0.250000] selected=0 start={334 0.51999664 continuous=334.519997}
+  channel.RowStart target.Period [st=72] // channel.RowStart
+  itVoice.voicer   pos{{334 0.51999664}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=03 logical=r1/t0 meta=row1/tick1 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={0 0 continuous=0.000000} advance=334.520 actualSt=72.00 rounded=72
+  itVoice.voicer   pos{{0 0}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=04 logical=r1/t1 meta=row1/tick2 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={334 0.51999664 continuous=334.519997} advance=334.520 actualSt=72.00 rounded=72
+  itVoice.voicer   pos{{334 0.51999664}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=05 logical=r1/t2 meta=row2/tick0 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={669 0.039993286 continuous=669.039993} advance=334.520 actualSt=72.00 rounded=72
+  itVoice.voicer   pos{{669 0.039993286}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=06 logical=r2/t0 meta=row2/tick1 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={1003 0.5599899 continuous=1003.559990} advance=334.520 actualSt=72.00 rounded=72
+  itVoice.voicer   pos{{1003 0.5599899}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=07 logical=r2/t1 meta=row2/tick2 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={1338 0.07998657 continuous=1338.079987} advance=334.520 actualSt=72.00 rounded=72
+  itVoice.voicer   pos{{1338 0.07998657}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-6(0) }} delta{0} final{Linear{ Finetune:C-6(0) }} // itVoice.freq
+call=08 logical=r2/t2 meta=row0/tick0 samples=20 pcm[first=-0.500000 mean=-0.500000 min=-0.500000 max=-0.500000] selected=1 start={1672 0.5999832 continuous=1672.599983}
+  channel.RowStart target.Period [st=60] // channel.RowStart
+  itVoice.voicer   pos{{1672 0.5999832}} loopsEnabled{true} // itVoice.voicer
+  itVoice.amp      active{true} muted{false} vol{64} mixing{128} mixingOverride{{false 0}} delta{0} final{1.00 (0.00dB)} // itVoice.amp
+  itVoice.freq     period{Linear{ Finetune:C-5(0) }} delta{0} final{Linear{ Finetune:C-5(0) }} // itVoice.freq

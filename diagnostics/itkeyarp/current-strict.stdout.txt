@@ -1,0 +1,101 @@
+
+=== explicit_pair: 显式 (48,1) -> (60,1) 对照 ===
+call 00 r0 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 01 r0 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 02 r0 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=334.52
+call 03 r1 t0 PCM=-0.500000 sample=1 reqSt=- actual=st~72(72.0,Δ334.5) start=0.00
+call 04 r1 t1 PCM=-0.500000 sample=1 reqSt=- actual=st~72(72.0,Δ334.5) start=334.52
+call 05 r1 t2 PCM=-0.500000 sample=1 reqSt=- actual=st~72(72.0,Δ334.5) start=669.04
+call 06 r2 t0 PCM=-0.500000 sample=1 reqSt=- actual=st~72(72.0,Δ334.5) start=1003.56
+call 07 r2 t1 PCM=-0.500000 sample=1 reqSt=- actual=st~72(72.0,Δ334.5) start=1338.08
+call 08 r2 t2 PCM=-0.500000 sample=1 reqSt=- actual=- start=1672.60
+  PASS: all diagnostic invariants matched
+  artifacts: diagnostics/itkeyarp/out/explicit_pair.trace.txt
+  wav:       diagnostics/itkeyarp/out/explicit_pair.wav
+
+=== omitted_instrument_then_inst_only: 第二行省略乐器号，第三行仅乐器 1 ===
+call 00 r0 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 01 r0 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 02 r0 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=334.52
+call 03 r1 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 04 r1 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 05 r1 t2 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=334.52
+call 06 r2 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=501.78
+call 07 r2 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=669.04
+call 08 r2 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=836.30
+  FAIL [PCM_SAMPLE_SELECTION] call=3 r1 t0: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  FAIL [ACTUAL_PHASE_PERIOD] call=3 r1 t0: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 72
+  FAIL [PCM_SAMPLE_SELECTION] call=4 r1 t1: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  FAIL [ACTUAL_PHASE_PERIOD] call=4 r1 t1: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 72
+  FAIL [PCM_SAMPLE_SELECTION] call=5 r1 t2: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  FAIL [ACTUAL_PHASE_PERIOD] call=5 r1 t2: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 72
+  FAIL [PCM_SAMPLE_SELECTION] call=6 r2 t0: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  FAIL [ACTUAL_PHASE_PERIOD] call=6 r2 t0: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 72
+  FAIL [PCM_SAMPLE_SELECTION] call=7 r2 t1: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  FAIL [ACTUAL_PHASE_PERIOD] call=7 r2 t1: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 72
+  FAIL [PCM_SAMPLE_SELECTION] call=8 r2 t2: PCM 均值 0.250000 接近样本 0(+0.25)，期望样本 1(-0.50)
+  artifacts: diagnostics/itkeyarp/out/omitted_instrument_then_inst_only.trace.txt
+  wav:       diagnostics/itkeyarp/out/omitted_instrument_then_inst_only.wav
+
+=== arp_j37_then_empty: 显式第二行 J37，随后空行 ===
+call 00 r0 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 01 r0 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 02 r0 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=334.52
+call 03 r1 t0 PCM=-0.500000 sample=1 reqSt=60 actual=st~72(72.0,Δ334.5) start=0.00
+call 04 r1 t1 PCM=-0.500000 sample=1 reqSt=63 actual=st~60(60.0,Δ167.3) start=334.52
+call 05 r1 t2 PCM=-0.500000 sample=1 reqSt=67 actual=st~63(63.0,Δ198.9) start=501.78
+call 06 r2 t0 PCM=-0.500000 sample=1 reqSt=- actual=st~67(67.0,Δ250.6) start=700.69
+call 07 r2 t1 PCM=-0.500000 sample=1 reqSt=- actual=st~67(67.0,Δ250.6) start=951.29
+call 08 r2 t2 PCM=-0.500000 sample=1 reqSt=- actual=- start=1201.90
+  FAIL [ARP_BASE_OR_STATE] call=3 r1 t0: J37 当前 tick 请求的绝对半音为 60；应基于映射基音 72 加偏移，得到 72
+  FAIL [PERIOD_APPLY_LAG] call=3 r1 t0: 效果请求半音 60，但本缓冲相位增量反推实际使用 72；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=4 r1 t1: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 75
+  FAIL [ARP_BASE_OR_STATE] call=4 r1 t1: J37 当前 tick 请求的绝对半音为 63；应基于映射基音 72 加偏移，得到 75
+  FAIL [PERIOD_APPLY_LAG] call=4 r1 t1: 效果请求半音 63，但本缓冲相位增量反推实际使用 60；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=5 r1 t2: 由相位增量反推实际重采样半音为 63（观测 63.00，前进 198.91 源帧），期望 79
+  FAIL [ARP_BASE_OR_STATE] call=5 r1 t2: J37 当前 tick 请求的绝对半音为 67；应基于映射基音 72 加偏移，得到 79
+  FAIL [PERIOD_APPLY_LAG] call=5 r1 t2: 效果请求半音 67，但本缓冲相位增量反推实际使用 63；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=6 r2 t0: 由相位增量反推实际重采样半音为 67（观测 67.00，前进 250.61 源帧），期望 72
+  FAIL [ACTUAL_PHASE_PERIOD] call=7 r2 t1: 由相位增量反推实际重采样半音为 67（观测 67.00，前进 250.61 源帧），期望 72
+  artifacts: diagnostics/itkeyarp/out/arp_j37_then_empty.trace.txt
+  wav:       diagnostics/itkeyarp/out/arp_j37_then_empty.wav
+
+=== arp_j37_then_instrument_only: 显式第二行 J37，随后仅乐器 1 ===
+call 00 r0 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 01 r0 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 02 r0 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=334.52
+call 03 r1 t0 PCM=-0.500000 sample=1 reqSt=60 actual=st~72(72.0,Δ334.5) start=0.00
+call 04 r1 t1 PCM=-0.500000 sample=1 reqSt=63 actual=st~60(60.0,Δ167.3) start=334.52
+call 05 r1 t2 PCM=-0.500000 sample=1 reqSt=67 actual=st~63(63.0,Δ198.9) start=501.78
+call 06 r2 t0 PCM=-0.500000 sample=1 reqSt=- actual=st~67(67.0,Δ250.6) start=700.69
+call 07 r2 t1 PCM=-0.500000 sample=1 reqSt=- actual=st~67(67.0,Δ250.6) start=951.29
+call 08 r2 t2 PCM=-0.500000 sample=1 reqSt=- actual=- start=1201.90
+  FAIL [ARP_BASE_OR_STATE] call=3 r1 t0: J37 当前 tick 请求的绝对半音为 60；应基于映射基音 72 加偏移，得到 72
+  FAIL [PERIOD_APPLY_LAG] call=3 r1 t0: 效果请求半音 60，但本缓冲相位增量反推实际使用 72；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=4 r1 t1: 由相位增量反推实际重采样半音为 60（观测 60.00，前进 167.26 源帧），期望 75
+  FAIL [ARP_BASE_OR_STATE] call=4 r1 t1: J37 当前 tick 请求的绝对半音为 63；应基于映射基音 72 加偏移，得到 75
+  FAIL [PERIOD_APPLY_LAG] call=4 r1 t1: 效果请求半音 63，但本缓冲相位增量反推实际使用 60；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=5 r1 t2: 由相位增量反推实际重采样半音为 63（观测 63.00，前进 198.91 源帧），期望 79
+  FAIL [ARP_BASE_OR_STATE] call=5 r1 t2: J37 当前 tick 请求的绝对半音为 67；应基于映射基音 72 加偏移，得到 79
+  FAIL [PERIOD_APPLY_LAG] call=5 r1 t2: 效果请求半音 67，但本缓冲相位增量反推实际使用 63；IT voice 缓存 finalPeriod 在渲染后 Tick 才刷新，形成一拍滞后
+  FAIL [ACTUAL_PHASE_PERIOD] call=6 r2 t0: 由相位增量反推实际重采样半音为 67（观测 67.00，前进 250.61 源帧），期望 72
+  FAIL [ACTUAL_PHASE_PERIOD] call=7 r2 t1: 由相位增量反推实际重采样半音为 67（观测 67.00，前进 250.61 源帧），期望 72
+  artifacts: diagnostics/itkeyarp/out/arp_j37_then_instrument_only.trace.txt
+  wav:       diagnostics/itkeyarp/out/arp_j37_then_instrument_only.wav
+
+=== third_sample_mapping: (48,1) -> (72,1) 校验第三样本 ===
+call 00 r0 t0 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=0.00
+call 01 r0 t1 PCM=+0.250000 sample=0 reqSt=- actual=st~60(60.0,Δ167.3) start=167.26
+call 02 r0 t2 PCM=+0.250000 sample=0 reqSt=- actual=- start=334.52
+call 03 r1 t0 PCM=+0.750000 sample=2 reqSt=- actual=st~48(48.0,Δ83.6) start=0.00
+call 04 r1 t1 PCM=+0.750000 sample=2 reqSt=- actual=st~48(48.0,Δ83.6) start=83.63
+call 05 r1 t2 PCM=+0.750000 sample=2 reqSt=- actual=st~48(48.0,Δ83.6) start=167.26
+call 06 r2 t0 PCM=+0.750000 sample=2 reqSt=- actual=st~48(48.0,Δ83.6) start=250.89
+call 07 r2 t1 PCM=+0.750000 sample=2 reqSt=- actual=st~48(48.0,Δ83.6) start=334.52
+call 08 r2 t2 PCM=+0.750000 sample=2 reqSt=- actual=- start=418.15
+  PASS: all diagnostic invariants matched
+  artifacts: diagnostics/itkeyarp/out/third_sample_mapping.trace.txt
+  wav:       diagnostics/itkeyarp/out/third_sample_mapping.wav
+
+Report: diagnostics/itkeyarp/out/report.json
+Total oracle findings: 31
