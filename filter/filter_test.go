@@ -65,6 +65,56 @@ func TestEchoFilterZeroDelayNoFeedback(t *testing.T) {
 	assertMatrixAlmostEqual(t, second, dry, 1e-6)
 }
 
+func TestEchoFilterClonePreservesRateAndDelayHistory(t *testing.T) {
+	echo := EchoFilter{
+		EchoFilterSettings: EchoFilterSettings{
+			WetDryMix:  1,
+			Feedback:   0,
+			LeftDelay:  0.25,
+			RightDelay: 0.25,
+		},
+	}
+	echo.SetPlaybackRate(frequency.Frequency(8000))
+
+	dry := volume.Matrix{StaticMatrix: volume.StaticMatrix{0.5}, Channels: 1}
+	for i := 0; i < 10; i++ {
+		echo.Filter(dry)
+	}
+
+	clonedFilter := echo.Clone()
+	cloned, ok := clonedFilter.(*EchoFilter)
+	if !ok {
+		t.Fatalf("expected *EchoFilter clone, got %T", clonedFilter)
+	}
+	if cloned.playbackRate != echo.playbackRate {
+		t.Fatalf("cloned playback rate = %v, want %v", cloned.playbackRate, echo.playbackRate)
+	}
+	if cloned.initialFeedback != echo.initialFeedback {
+		t.Fatalf("cloned initial feedback = %v, want %v", cloned.initialFeedback, echo.initialFeedback)
+	}
+	if cloned.writePos != echo.writePos {
+		t.Fatalf("cloned write position = %d, want %d", cloned.writePos, echo.writePos)
+	}
+	if got := cloned.delay[0].delay; got != 4000 {
+		t.Fatalf("cloned delay = %d, want 4000", got)
+	}
+	if got, want := cloned.delay[0].buf[0], volume.Volume(0.5); got != want {
+		t.Fatalf("cloned delay history[0] = %v, want %v", got, want)
+	}
+
+	// A render channel refreshes the rate before every block. The clone must
+	// keep its history because the rate is unchanged.
+	cloned.SetPlaybackRate(frequency.Frequency(8000))
+	if got := cloned.delay[0].buf[0]; got != volume.Volume(0.5) {
+		t.Fatalf("rate refresh discarded cloned delay history: got %v", got)
+	}
+
+	cloned.delay[0].buf[0] = 0.25
+	if got := echo.delay[0].buf[0]; got != volume.Volume(0.5) {
+		t.Fatalf("clone delay buffer aliases original buffer: original[0]=%v", got)
+	}
+}
+
 func TestResonantFilterBypassWhenWideOpen(t *testing.T) {
 	rf := NewITResonantFilter(0xFF, 0x00, false, false)
 	rf.SetPlaybackRate(frequency.Frequency(44100))

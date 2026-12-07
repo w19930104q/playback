@@ -16,7 +16,7 @@ func (c *channel[TPeriod, TGlobalVolume, TMixingVolume, TVolume, TPanning]) addP
 		vol volume.Volume
 		ch  index.Channel
 	}
-	pnvc := make([]pnVolChan, len(m.virtualOutputs))
+	pnvc := make([]pnVolChan, 0, len(m.virtualOutputs))
 	for i := range m.virtualOutputs {
 		ch := index.Channel(i)
 		rc := &m.virtualOutputs[ch]

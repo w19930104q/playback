@@ -63,10 +63,7 @@ func (e *EchoFilter) SetPlaybackRate(playback frequency.Frequency) {
 }
 
 func (e *EchoFilter) Clone() Filter {
-	clone := EchoFilter{
-		EchoFilterSettings: e.EchoFilterSettings,
-		writePos:           e.writePos,
-	}
+	clone := *e
 	for i := range clone.delay {
 		clone.delay[i].buf = make([]volume.Volume, len(e.delay[i].buf))
 		copy(clone.delay[i].buf, e.delay[i].buf)

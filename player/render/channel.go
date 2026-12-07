@@ -65,7 +65,13 @@ func (c *Channel[TPeriod]) StopVoice() {
 
 	var fn func()
 	fn, c.vrem = c.vrem, nil
-	c.v.Stop()
+	v := c.v
+	// The slot is reusable as soon as the voice has been stopped. Keeping the
+	// old pointer would make callers that scan for nil slots treat a freed
+	// channel as occupied forever.
+	c.v = nil
+
+	v.Stop()
 
 	if fn != nil {
 		fn()
