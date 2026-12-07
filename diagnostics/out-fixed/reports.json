@@ -1,0 +1,2256 @@
+[
+  {
+    "spec": {
+      "ID": "8bit-33000f-raw-1ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 1,
+      "Encoding": "raw",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/8bit-33000f-raw-1ch.it",
+    "it_file_sha256": "bed9ff3adcc4e565d3597817b09bddb1161a6935595d91ce872762f126808469",
+    "payload_file": "diagnostics/out-fixed/payloads/8bit-33000f-raw-1ch.bin",
+    "parser_stage": {
+      "header_length": 33000,
+      "flags": 1,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 33000,
+      "built_payload_length": 33000,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "f267ab4ff6a7f0ec087c89cfbde39d1efbfb7b8ba3bcfd8ca0ee22640924d26a",
+      "built_payload_sha256": "f267ab4ff6a7f0ec087c89cfbde39d1efbfb7b8ba3bcfd8ca0ee22640924d26a"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 33000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "1"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 32768,
+      "frames": 33000,
+      "channels": 1,
+      "max_abs_error": 0,
+      "mismatched_frames": 0,
+      "mismatched_channel_samples": 0,
+      "boundary_window": [
+        {
+          "n": 32764,
+          "want_normalized": [
+            -0.0078125
+          ],
+          "got_normalized": [
+            -0.0078125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32765,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            0
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32766,
+          "want_normalized": [
+            0.0078125
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32767,
+          "want_normalized": [
+            0.015625
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32768,
+          "want_normalized": [
+            0.0234375
+          ],
+          "got_normalized": [
+            0.0234375
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32769,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32770,
+          "want_normalized": [
+            0.0390625
+          ],
+          "got_normalized": [
+            0.0390625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32771,
+          "want_normalized": [
+            0.046875
+          ],
+          "got_normalized": [
+            0.046875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32772,
+          "want_normalized": [
+            0.0546875
+          ],
+          "got_normalized": [
+            0.0546875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32773,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32774,
+          "want_normalized": [
+            0.0703125
+          ],
+          "got_normalized": [
+            0.0703125
+          ],
+          "max_abs_error": 0
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/8bit-33000f-raw-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 33000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0,
+      "mismatched_frames": 0
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "8bit-33000f-raw-2ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 2,
+      "Encoding": "raw",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/8bit-33000f-raw-2ch.it",
+    "it_file_sha256": "4d0fbd0f0c943cda805edd47c92a4a18e326916b19881a5497911cf71c1b1491",
+    "payload_file": "diagnostics/out-fixed/payloads/8bit-33000f-raw-2ch.bin",
+    "parser_stage": {
+      "header_length": 33000,
+      "flags": 5,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 66000,
+      "built_payload_length": 66000,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "95af7606ede742a44e773c196ae7e9c49c7bdb71966987232f9e6341aa113504",
+      "built_payload_sha256": "95af7606ede742a44e773c196ae7e9c49c7bdb71966987232f9e6341aa113504"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 4181.5,
+      "internal_sample_length_frames": 33000,
+      "internal_sample_channels": 2,
+      "internal_sample_format": "1"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 0.5,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.09481859410430839,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 32768,
+      "frames": 33000,
+      "channels": 2,
+      "max_abs_error": 0.125,
+      "mismatched_frames": 32933,
+      "mismatched_channel_samples": 62124,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.0703125,
+          0.0546875
+        ],
+        "got_normalized": [
+          -0.0703125,
+          -0.0625
+        ],
+        "abs_error": [
+          0,
+          0.1171875
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 32764,
+          "want_normalized": [
+            -0.0078125,
+            0.0234375
+          ],
+          "got_normalized": [
+            0.0390625,
+            0.03125
+          ],
+          "max_abs_error": 0.046875
+        },
+        {
+          "n": 32765,
+          "want_normalized": [
+            0,
+            0.015625
+          ],
+          "got_normalized": [
+            0.0234375,
+            0.015625
+          ],
+          "max_abs_error": 0.0234375
+        },
+        {
+          "n": 32766,
+          "want_normalized": [
+            0.0078125,
+            0.0078125
+          ],
+          "got_normalized": [
+            0.0078125,
+            0
+          ],
+          "max_abs_error": 0.0078125
+        },
+        {
+          "n": 32767,
+          "want_normalized": [
+            0.015625,
+            0
+          ],
+          "got_normalized": [
+            -0.0078125,
+            -0.015625
+          ],
+          "max_abs_error": 0.0234375
+        },
+        {
+          "n": 32768,
+          "want_normalized": [
+            0.0234375,
+            -0.0078125
+          ],
+          "got_normalized": [
+            -0.0234375,
+            -0.03125
+          ],
+          "max_abs_error": 0.046875
+        },
+        {
+          "n": 32769,
+          "want_normalized": [
+            0.03125,
+            -0.015625
+          ],
+          "got_normalized": [
+            -0.0390625,
+            0.0546875
+          ],
+          "max_abs_error": 0.0703125
+        },
+        {
+          "n": 32770,
+          "want_normalized": [
+            0.0390625,
+            -0.0234375
+          ],
+          "got_normalized": [
+            0.046875,
+            0.0390625
+          ],
+          "max_abs_error": 0.0625
+        },
+        {
+          "n": 32771,
+          "want_normalized": [
+            0.046875,
+            -0.03125
+          ],
+          "got_normalized": [
+            0.03125,
+            0.0234375
+          ],
+          "max_abs_error": 0.0546875
+        },
+        {
+          "n": 32772,
+          "want_normalized": [
+            0.0546875,
+            -0.0390625
+          ],
+          "got_normalized": [
+            0.015625,
+            0.0078125
+          ],
+          "max_abs_error": 0.046875
+        },
+        {
+          "n": 32773,
+          "want_normalized": [
+            0.0625,
+            0.0546875
+          ],
+          "got_normalized": [
+            0,
+            -0.0078125
+          ],
+          "max_abs_error": 0.0625
+        },
+        {
+          "n": 32774,
+          "want_normalized": [
+            0.0703125,
+            0.046875
+          ],
+          "got_normalized": [
+            -0.015625,
+            -0.0234375
+          ],
+          "max_abs_error": 0.0859375
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/8bit-33000f-raw-2ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 33000,
+      "sample_channels": 2,
+      "max_abs_error_vs_canonical_normalized": 0.125,
+      "mismatched_frames": 32933,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.0703125,
+          0.0546875
+        ],
+        "got_normalized": [
+          -0.0703125,
+          -0.0625
+        ],
+        "abs_error": [
+          0,
+          0.1171875
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "8bit-33000f-it214-1ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 1,
+      "Encoding": "it214",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/8bit-33000f-it214-1ch.it",
+    "it_file_sha256": "7366f142b183402b2c1e0ca7e116383636b0c3018c74e646690247a0c1e87361",
+    "payload_file": "diagnostics/out-fixed/payloads/8bit-33000f-it214-1ch.bin",
+    "parser_stage": {
+      "header_length": 33000,
+      "flags": 9,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 33000,
+      "built_payload_length": 24758,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "890310b7bd4dcb8a39c8b4d81522cc7b2fbc4673d06dd2dc42d82148a01ad806",
+      "built_payload_sha256": "518e50b6fc0b96818b42c928d412f9d2c0dd3f8da46607adee0bd55479c24b2c"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 33000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "1"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 32768,
+      "frames": 33000,
+      "channels": 1,
+      "max_abs_error": 0.015625,
+      "mismatched_frames": 232,
+      "mismatched_channel_samples": 232,
+      "first_mismatch": {
+        "n": 32768,
+        "want_normalized": [
+          0.0234375
+        ],
+        "got_normalized": [
+          0.0390625
+        ],
+        "abs_error": [
+          0.015625
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 32764,
+          "want_normalized": [
+            -0.0078125
+          ],
+          "got_normalized": [
+            -0.0078125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32765,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            0
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32766,
+          "want_normalized": [
+            0.0078125
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32767,
+          "want_normalized": [
+            0.015625
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32768,
+          "want_normalized": [
+            0.0234375
+          ],
+          "got_normalized": [
+            0.0390625
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32769,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            0.046875
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32770,
+          "want_normalized": [
+            0.0390625
+          ],
+          "got_normalized": [
+            0.0546875
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32771,
+          "want_normalized": [
+            0.046875
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32772,
+          "want_normalized": [
+            0.0546875
+          ],
+          "got_normalized": [
+            0.0703125
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32773,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            0.078125
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32774,
+          "want_normalized": [
+            0.0703125
+          ],
+          "got_normalized": [
+            0.0859375
+          ],
+          "max_abs_error": 0.015625
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/8bit-33000f-it214-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 33000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0.015625,
+      "mismatched_frames": 232,
+      "first_mismatch": {
+        "n": 32768,
+        "want_normalized": [
+          0.0234375
+        ],
+        "got_normalized": [
+          0.0390625
+        ],
+        "abs_error": [
+          0.015625
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "8bit-33000f-it214-2ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 2,
+      "Encoding": "it214",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "",
+    "it_file_sha256": "",
+    "payload_file": "",
+    "panic": "Illegal bit width 205 for 8-bit sample\n\ngoroutine 1 [running]:\nruntime/debug.Stack()\n\t/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e\nmain.runCaseSafe.func1()\n\t/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48\npanic({0x5c59e0?, 0x305be2d000e0?})\n\t/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a\ngithub.com/gotracker/playback/format/it/load.uncompress8IT214({0x305be2b18000, 0x101d0, 0x101d0})\n\t/workspace/format/it/load/instrument.go:575 +0x3a8\ngithub.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x305be28d41e0?, 0x305be28d2280, 0x305be28382a0, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})\n\t/workspace/format/it/load/instrument.go:426 +0x49a\ngithub.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x305be2c4c500, {0x646008, 0x82c890}, {0x305be28382a0, 0x1, 0x101d0}, {0x1, 0x0, 0x0}, 0x305be2850e70?, ...)\n\t/workspace/format/it/load/instrument.go:211 +0x712\ngithub.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x305be2872600, {0x0, 0x0, 0x0}, 0x1)\n\t/workspace/format/it/load/itformat.go:166 +0xc1a\ngithub.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x5f8f20?, 0xef795b061b659701?})\n\t/workspace/format/it/load/itformat.go:96 +0x99\ngithub.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x305be2850cc0?}, {0x0, 0x0, 0x0})\n\t/workspace/format/it/load/itformat.go:286 +0x55\ngithub.com/gotracker/playback/format/common.Load(...)\n\t/workspace/format/common/loadformat.go:13\ngithub.com/gotracker/playback/format/it/load.IT(...)\n\t/workspace/format/it/load/load.go:13\ngithub.com/gotracker/playback/format/it.format.LoadFromReader(...)\n\t/workspace/format/it/it.go:40\nmain.runCase({{0x305be27ba0a8, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x305be2906000, ...}, ...}, ...)\n\t/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14\nmain.runCaseSafe({{0x305be27ba0a8, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x305be2906000, ...}, ...}, ...)\n\t/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5\nmain.main()\n\t/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c\n"
+  },
+  {
+    "spec": {
+      "ID": "8bit-33000f-it215-1ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 1,
+      "Encoding": "it215",
+      "C5Speed": 8363,
+      "TrackerVersion": 533
+    },
+    "it_file": "diagnostics/out-fixed/files/8bit-33000f-it215-1ch.it",
+    "it_file_sha256": "5caadeda744b19567949b2cc95054d29535d9464a42e46ea58137befdbb9be01",
+    "payload_file": "diagnostics/out-fixed/payloads/8bit-33000f-it215-1ch.bin",
+    "parser_stage": {
+      "header_length": 33000,
+      "flags": 9,
+      "convert_flags": 5,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 33000,
+      "built_payload_length": 24758,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "458ce365ab0673c730cbf11cdd9bb918168382b34e4d61c6fc5d49671c438374",
+      "built_payload_sha256": "598824e4a20e33aace1508772b0754702f44a5e7e6c262fe19ed7781564e4ad5"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 33000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "1"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 32768,
+      "frames": 33000,
+      "channels": 1,
+      "max_abs_error": 0.078125,
+      "mismatched_frames": 31262,
+      "mismatched_channel_samples": 31262,
+      "first_mismatch": {
+        "n": 1,
+        "want_normalized": [
+          -0.0625
+        ],
+        "got_normalized": [
+          0.0078125
+        ],
+        "abs_error": [
+          0.0703125
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 32764,
+          "want_normalized": [
+            -0.0078125
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32765,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0.0078125
+        },
+        {
+          "n": 32766,
+          "want_normalized": [
+            0.0078125
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 32767,
+          "want_normalized": [
+            0.015625
+          ],
+          "got_normalized": [
+            0.0078125
+          ],
+          "max_abs_error": 0.0078125
+        },
+        {
+          "n": 32768,
+          "want_normalized": [
+            0.0234375
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0.0078125
+        },
+        {
+          "n": 32769,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.015625
+        },
+        {
+          "n": 32770,
+          "want_normalized": [
+            0.0390625
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.0234375
+        },
+        {
+          "n": 32771,
+          "want_normalized": [
+            0.046875
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.03125
+        },
+        {
+          "n": 32772,
+          "want_normalized": [
+            0.0546875
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.0390625
+        },
+        {
+          "n": 32773,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.046875
+        },
+        {
+          "n": 32774,
+          "want_normalized": [
+            0.0703125
+          ],
+          "got_normalized": [
+            0.015625
+          ],
+          "max_abs_error": 0.0546875
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/8bit-33000f-it215-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 33000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0.078125,
+      "mismatched_frames": 31262,
+      "first_mismatch": {
+        "n": 1,
+        "want_normalized": [
+          -0.0625
+        ],
+        "got_normalized": [
+          0.0078125
+        ],
+        "abs_error": [
+          0.0703125
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "8bit-33000f-it215-2ch",
+      "BitDepth": 8,
+      "Frames": 33000,
+      "Channels": 2,
+      "Encoding": "it215",
+      "C5Speed": 8363,
+      "TrackerVersion": 533
+    },
+    "it_file": "diagnostics/out-fixed/files/8bit-33000f-it215-2ch.it",
+    "it_file_sha256": "8449856054e4e6ef07bb2821d6547e411564adbaa3e2b26addc0e1016f0b6bf6",
+    "payload_file": "diagnostics/out-fixed/payloads/8bit-33000f-it215-2ch.bin",
+    "parser_stage": {
+      "header_length": 33000,
+      "flags": 13,
+      "convert_flags": 5,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 66000,
+      "built_payload_length": 49516,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "068a9484a3b5e6f809cca964d9af35cab0bf78e1dcd3e735b8fd7681b3749865",
+      "built_payload_sha256": "66c13de5c77d15cf4a30e399dc58fafd3a70902269c6618633cefabad450cfe3"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 4181.5,
+      "internal_sample_length_frames": 33000,
+      "internal_sample_channels": 2,
+      "internal_sample_format": "1"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 0.5,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.09481859410430839,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 32768,
+      "frames": 33000,
+      "channels": 2,
+      "max_abs_error": 1.0703125,
+      "mismatched_frames": 32932,
+      "mismatched_channel_samples": 63835,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.0703125,
+          0.0546875
+        ],
+        "got_normalized": [
+          -0.0703125,
+          0.0078125
+        ],
+        "abs_error": [
+          0,
+          0.046875
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 32764,
+          "want_normalized": [
+            -0.0078125,
+            0.0234375
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.7734375
+        },
+        {
+          "n": 32765,
+          "want_normalized": [
+            0,
+            0.015625
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.765625
+        },
+        {
+          "n": 32766,
+          "want_normalized": [
+            0.0078125,
+            0.0078125
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.7578125
+        },
+        {
+          "n": 32767,
+          "want_normalized": [
+            0.015625,
+            0
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.765625
+        },
+        {
+          "n": 32768,
+          "want_normalized": [
+            0.0234375,
+            -0.0078125
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.7734375
+        },
+        {
+          "n": 32769,
+          "want_normalized": [
+            0.03125,
+            -0.015625
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.78125
+        },
+        {
+          "n": 32770,
+          "want_normalized": [
+            0.0390625,
+            -0.0234375
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.7890625
+        },
+        {
+          "n": 32771,
+          "want_normalized": [
+            0.046875,
+            -0.03125
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.796875
+        },
+        {
+          "n": 32772,
+          "want_normalized": [
+            0.0546875,
+            -0.0390625
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.8046875
+        },
+        {
+          "n": 32773,
+          "want_normalized": [
+            0.0625,
+            0.0546875
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.7109375
+        },
+        {
+          "n": 32774,
+          "want_normalized": [
+            0.0703125,
+            0.046875
+          ],
+          "got_normalized": [
+            0.765625,
+            0.765625
+          ],
+          "max_abs_error": 0.71875
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/8bit-33000f-it215-2ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 33000,
+      "sample_channels": 2,
+      "max_abs_error_vs_canonical_normalized": 1.0703125,
+      "mismatched_frames": 32932,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.0703125,
+          0.0546875
+        ],
+        "got_normalized": [
+          -0.0703125,
+          0.0078125
+        ],
+        "abs_error": [
+          0,
+          0.046875
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-raw-1ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 1,
+      "Encoding": "raw",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/16bit-17000f-raw-1ch.it",
+    "it_file_sha256": "a7a1ea5a24df6ae08e925989eb946ebc2f508f626b0541924d4bcb5e3fc53226",
+    "payload_file": "diagnostics/out-fixed/payloads/16bit-17000f-raw-1ch.bin",
+    "parser_stage": {
+      "header_length": 17000,
+      "flags": 3,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 34000,
+      "built_payload_length": 34000,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "2e85ca322065aaaac7c1edece1f3269012a4172555b5eb8593c5b3ce897451bb",
+      "built_payload_sha256": "2e85ca322065aaaac7c1edece1f3269012a4172555b5eb8593c5b3ce897451bb"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 17000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "3"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 16384,
+      "frames": 17000,
+      "channels": 1,
+      "max_abs_error": 0,
+      "mismatched_frames": 0,
+      "mismatched_channel_samples": 0,
+      "boundary_window": [
+        {
+          "n": 16380,
+          "want_normalized": [
+            -0.21875
+          ],
+          "got_normalized": [
+            -0.21875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16381,
+          "want_normalized": [
+            -0.1875
+          ],
+          "got_normalized": [
+            -0.1875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16382,
+          "want_normalized": [
+            -0.15625
+          ],
+          "got_normalized": [
+            -0.15625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16383,
+          "want_normalized": [
+            -0.125
+          ],
+          "got_normalized": [
+            -0.125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16384,
+          "want_normalized": [
+            -0.09375
+          ],
+          "got_normalized": [
+            -0.09375
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16385,
+          "want_normalized": [
+            -0.0625
+          ],
+          "got_normalized": [
+            -0.0625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16386,
+          "want_normalized": [
+            -0.03125
+          ],
+          "got_normalized": [
+            -0.03125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16387,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            0
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16388,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16389,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16390,
+          "want_normalized": [
+            0.09375
+          ],
+          "got_normalized": [
+            0.09375
+          ],
+          "max_abs_error": 0
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/16bit-17000f-raw-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 17000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0,
+      "mismatched_frames": 0
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-raw-2ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 2,
+      "Encoding": "raw",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/16bit-17000f-raw-2ch.it",
+    "it_file_sha256": "afec4d75bc50da0e8a561ab610cf87185e0d320093e55aff913f9162fcb49812",
+    "payload_file": "diagnostics/out-fixed/payloads/16bit-17000f-raw-2ch.bin",
+    "parser_stage": {
+      "header_length": 17000,
+      "flags": 7,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 68000,
+      "built_payload_length": 68000,
+      "parsed_prefix_matches_built_payload": true,
+      "parsed_data_sha256": "e85d5e4939a33806bf19bee64dd6f700ec339f3a8a050dfd53963d40bfa15d04",
+      "built_payload_sha256": "e85d5e4939a33806bf19bee64dd6f700ec339f3a8a050dfd53963d40bfa15d04"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 4181.5,
+      "internal_sample_length_frames": 17000,
+      "internal_sample_channels": 2,
+      "internal_sample_format": "3"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 0.5,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.09481859410430839,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 16384,
+      "frames": 17000,
+      "channels": 2,
+      "max_abs_error": 0.5,
+      "mismatched_frames": 16966,
+      "mismatched_channel_samples": 32004,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.28125,
+          0.21875
+        ],
+        "got_normalized": [
+          -0.28125,
+          -0.25
+        ],
+        "abs_error": [
+          0,
+          0.46875
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 16380,
+          "want_normalized": [
+            -0.21875,
+            0.21875
+          ],
+          "got_normalized": [
+            0.09375,
+            0.0625
+          ],
+          "max_abs_error": 0.3125
+        },
+        {
+          "n": 16381,
+          "want_normalized": [
+            -0.1875,
+            0.1875
+          ],
+          "got_normalized": [
+            0.03125,
+            0
+          ],
+          "max_abs_error": 0.21875
+        },
+        {
+          "n": 16382,
+          "want_normalized": [
+            -0.15625,
+            0.15625
+          ],
+          "got_normalized": [
+            -0.03125,
+            -0.0625
+          ],
+          "max_abs_error": 0.21875
+        },
+        {
+          "n": 16383,
+          "want_normalized": [
+            -0.125,
+            0.125
+          ],
+          "got_normalized": [
+            -0.09375,
+            -0.125
+          ],
+          "max_abs_error": 0.25
+        },
+        {
+          "n": 16384,
+          "want_normalized": [
+            -0.09375,
+            0.09375
+          ],
+          "got_normalized": [
+            -0.15625,
+            0.21875
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16385,
+          "want_normalized": [
+            -0.0625,
+            0.0625
+          ],
+          "got_normalized": [
+            0.1875,
+            0.15625
+          ],
+          "max_abs_error": 0.25
+        },
+        {
+          "n": 16386,
+          "want_normalized": [
+            -0.03125,
+            0.03125
+          ],
+          "got_normalized": [
+            0.125,
+            0.09375
+          ],
+          "max_abs_error": 0.15625
+        },
+        {
+          "n": 16387,
+          "want_normalized": [
+            0,
+            0
+          ],
+          "got_normalized": [
+            0.0625,
+            0.03125
+          ],
+          "max_abs_error": 0.0625
+        },
+        {
+          "n": 16388,
+          "want_normalized": [
+            0.03125,
+            -0.03125
+          ],
+          "got_normalized": [
+            0,
+            -0.03125
+          ],
+          "max_abs_error": 0.03125
+        },
+        {
+          "n": 16389,
+          "want_normalized": [
+            0.0625,
+            -0.0625
+          ],
+          "got_normalized": [
+            -0.0625,
+            -0.09375
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16390,
+          "want_normalized": [
+            0.09375,
+            -0.09375
+          ],
+          "got_normalized": [
+            -0.125,
+            -0.15625
+          ],
+          "max_abs_error": 0.21875
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/16bit-17000f-raw-2ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 17000,
+      "sample_channels": 2,
+      "max_abs_error_vs_canonical_normalized": 0.5,
+      "mismatched_frames": 16966,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.28125,
+          0.21875
+        ],
+        "got_normalized": [
+          -0.28125,
+          -0.25
+        ],
+        "abs_error": [
+          0,
+          0.46875
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-it214-1ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 1,
+      "Encoding": "it214",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "diagnostics/out-fixed/files/16bit-17000f-it214-1ch.it",
+    "it_file_sha256": "41f723d2a9b060342cbbad4207e8986097a438a4837f0b7d89d866c5250680b0",
+    "payload_file": "diagnostics/out-fixed/payloads/16bit-17000f-it214-1ch.bin",
+    "parser_stage": {
+      "header_length": 17000,
+      "flags": 11,
+      "convert_flags": 1,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 34000,
+      "built_payload_length": 34010,
+      "parsed_prefix_matches_built_payload": false,
+      "parsed_data_sha256": "f0e3f51997172b644b8a03ef8e7dd92f07968cc8c2914c610c4d425b80eb1d62",
+      "built_payload_sha256": "dbe97cae157d71aaaaf1a9b730b6dddf3db20cbb04da00541af366852baacafb"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 17000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "3"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 16384,
+      "frames": 17000,
+      "channels": 1,
+      "max_abs_error": 0.125,
+      "mismatched_frames": 615,
+      "mismatched_channel_samples": 615,
+      "first_mismatch": {
+        "n": 16384,
+        "want_normalized": [
+          -0.09375
+        ],
+        "got_normalized": [
+          -0.21875
+        ],
+        "abs_error": [
+          0.125
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 16380,
+          "want_normalized": [
+            -0.21875
+          ],
+          "got_normalized": [
+            -0.21875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16381,
+          "want_normalized": [
+            -0.1875
+          ],
+          "got_normalized": [
+            -0.1875
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16382,
+          "want_normalized": [
+            -0.15625
+          ],
+          "got_normalized": [
+            -0.15625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16383,
+          "want_normalized": [
+            -0.125
+          ],
+          "got_normalized": [
+            -0.125
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16384,
+          "want_normalized": [
+            -0.09375
+          ],
+          "got_normalized": [
+            -0.21875
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16385,
+          "want_normalized": [
+            -0.0625
+          ],
+          "got_normalized": [
+            -0.1875
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16386,
+          "want_normalized": [
+            -0.03125
+          ],
+          "got_normalized": [
+            -0.15625
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16387,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            -0.125
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16388,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            -0.09375
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16389,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            -0.0625
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16390,
+          "want_normalized": [
+            0.09375
+          ],
+          "got_normalized": [
+            -0.03125
+          ],
+          "max_abs_error": 0.125
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/16bit-17000f-it214-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 17000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0.125,
+      "mismatched_frames": 615,
+      "first_mismatch": {
+        "n": 16384,
+        "want_normalized": [
+          -0.09375
+        ],
+        "got_normalized": [
+          -0.21875
+        ],
+        "abs_error": [
+          0.125
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-it214-2ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 2,
+      "Encoding": "it214",
+      "C5Speed": 8363,
+      "TrackerVersion": 532
+    },
+    "it_file": "",
+    "it_file_sha256": "",
+    "payload_file": "",
+    "panic": "Illegal bit width 64 for 16-bit sample\n\ngoroutine 1 [running]:\nruntime/debug.Stack()\n\t/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e\nmain.runCaseSafe.func1()\n\t/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48\npanic({0x5c59e0?, 0x305be27c4030?})\n\t/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a\ngithub.com/gotracker/playback/format/it/load.uncompress16IT214({0x305be2b88000, 0x109a0, 0x109a0}, 0x0)\n\t/workspace/format/it/load/instrument.go:685 +0x3d9\ngithub.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x305be28c41e0?, 0x305be28c2280, 0x305be28383f0, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})\n\t/workspace/format/it/load/instrument.go:424 +0x487\ngithub.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x305be2bda500, {0x646008, 0x82c890}, {0x305be28383f0, 0x1, 0x109a0}, {0x1, 0x0, 0x0}, 0x305be28510b0?, ...)\n\t/workspace/format/it/load/instrument.go:211 +0x712\ngithub.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x305be2872600, {0x0, 0x0, 0x0}, 0x1)\n\t/workspace/format/it/load/itformat.go:166 +0xc1a\ngithub.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x5f8f20?, 0x47a1b1f7faa90601?})\n\t/workspace/format/it/load/itformat.go:96 +0x99\ngithub.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x305be2850f00?}, {0x0, 0x0, 0x0})\n\t/workspace/format/it/load/itformat.go:286 +0x55\ngithub.com/gotracker/playback/format/common.Load(...)\n\t/workspace/format/common/loadformat.go:13\ngithub.com/gotracker/playback/format/it/load.IT(...)\n\t/workspace/format/it/load/load.go:13\ngithub.com/gotracker/playback/format/it.format.LoadFromReader(...)\n\t/workspace/format/it/it.go:40\nmain.runCase({{0x305be27ba138, 0x16}, 0x10, 0x4268, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x305be2906000, ...}, ...}, ...)\n\t/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14\nmain.runCaseSafe({{0x305be27ba138, 0x16}, 0x10, 0x4268, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x305be2906000, ...}, ...}, ...)\n\t/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5\nmain.main()\n\t/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c\n"
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-it215-1ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 1,
+      "Encoding": "it215",
+      "C5Speed": 8363,
+      "TrackerVersion": 533
+    },
+    "it_file": "diagnostics/out-fixed/files/16bit-17000f-it215-1ch.it",
+    "it_file_sha256": "469ef5c96de211574bef7bb350a2fa757a09b9408ae0ce167ed3ba3896b34159",
+    "payload_file": "diagnostics/out-fixed/payloads/16bit-17000f-it215-1ch.bin",
+    "parser_stage": {
+      "header_length": 17000,
+      "flags": 11,
+      "convert_flags": 5,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 34000,
+      "built_payload_length": 34010,
+      "parsed_prefix_matches_built_payload": false,
+      "parsed_data_sha256": "b8315c8c115566166890c6a7c38ce015a93f4286a56545e7fc30492a0f655ade",
+      "built_payload_sha256": "742a5de39a0675e21a52952b90e047f0dba4502d1977d82781c928d6059fadd3"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 8363,
+      "internal_sample_length_frames": 17000,
+      "internal_sample_channels": 1,
+      "internal_sample_format": "3"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 1,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.18963718820861677,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 8363,
+          "rate_ratio_vs_c5speed": 1,
+          "cents_deviation": 0
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 16384,
+      "frames": 17000,
+      "channels": 1,
+      "max_abs_error": 0.3125,
+      "mismatched_frames": 16104,
+      "mismatched_channel_samples": 16104,
+      "first_mismatch": {
+        "n": 1,
+        "want_normalized": [
+          -0.25
+        ],
+        "got_normalized": [
+          0.03125
+        ],
+        "abs_error": [
+          0.28125
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 16380,
+          "want_normalized": [
+            -0.21875
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0.25
+        },
+        {
+          "n": 16381,
+          "want_normalized": [
+            -0.1875
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0.21875
+        },
+        {
+          "n": 16382,
+          "want_normalized": [
+            -0.15625
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0.1875
+        },
+        {
+          "n": 16383,
+          "want_normalized": [
+            -0.125
+          ],
+          "got_normalized": [
+            0.03125
+          ],
+          "max_abs_error": 0.15625
+        },
+        {
+          "n": 16384,
+          "want_normalized": [
+            -0.09375
+          ],
+          "got_normalized": [
+            -0.0625
+          ],
+          "max_abs_error": 0.03125
+        },
+        {
+          "n": 16385,
+          "want_normalized": [
+            -0.0625
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.125
+        },
+        {
+          "n": 16386,
+          "want_normalized": [
+            -0.03125
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.09375
+        },
+        {
+          "n": 16387,
+          "want_normalized": [
+            0
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.0625
+        },
+        {
+          "n": 16388,
+          "want_normalized": [
+            0.03125
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.03125
+        },
+        {
+          "n": 16389,
+          "want_normalized": [
+            0.0625
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0
+        },
+        {
+          "n": 16390,
+          "want_normalized": [
+            0.09375
+          ],
+          "got_normalized": [
+            0.0625
+          ],
+          "max_abs_error": 0.03125
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/16bit-17000f-it215-1ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 17000,
+      "sample_channels": 1,
+      "max_abs_error_vs_canonical_normalized": 0.3125,
+      "mismatched_frames": 16104,
+      "first_mismatch": {
+        "n": 1,
+        "want_normalized": [
+          -0.25
+        ],
+        "got_normalized": [
+          0.03125
+        ],
+        "abs_error": [
+          0.28125
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  },
+  {
+    "spec": {
+      "ID": "16bit-17000f-it215-2ch",
+      "BitDepth": 16,
+      "Frames": 17000,
+      "Channels": 2,
+      "Encoding": "it215",
+      "C5Speed": 8363,
+      "TrackerVersion": 533
+    },
+    "it_file": "diagnostics/out-fixed/files/16bit-17000f-it215-2ch.it",
+    "it_file_sha256": "ddc4430a9eab3d58066aec2d8c5f8605b63cfcec42680c023e74ebbfa6f673b6",
+    "payload_file": "diagnostics/out-fixed/payloads/16bit-17000f-it215-2ch.bin",
+    "parser_stage": {
+      "header_length": 17000,
+      "flags": 15,
+      "convert_flags": 5,
+      "c5_speed": 8363,
+      "sample_pointer": 848,
+      "parsed_data_length": 68000,
+      "built_payload_length": 68020,
+      "parsed_prefix_matches_built_payload": false,
+      "parsed_data_sha256": "b44d4a0d2b9330daf257c079b20e717037809cf9c5897383e5862c5a685ef2ec",
+      "built_payload_sha256": "7e48ff6aa3306b8b1eb387f76893aa32ce60b0e57b98f3359b3de583a7c60e3c"
+    },
+    "converter_stage": {
+      "song_type": "*layout.Song[github.com/gotracker/playback/period.Linear]",
+      "instrument_index": 0,
+      "instrument_type": "*instrument.PCM[github.com/gotracker/playback/format/it/volume.FineVolume,github.com/gotracker/playback/format/it/volume.Volume,github.com/gotracker/playback/format/it/panning.Panning]",
+      "converted_sample_rate_hz": 4181.5,
+      "internal_sample_length_frames": 17000,
+      "internal_sample_channels": 2,
+      "internal_sample_format": "3"
+    },
+    "rate_stage": {
+      "trigger_note": 60,
+      "period_finetune": 3840,
+      "linear_converter_frequency_multiplier": 1,
+      "checks": [
+        {
+          "output_rate_hz": 8363,
+          "sampler_add_per_output_frame": 0.5,
+          "expected_sampler_add_per_output_frame": 1,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        },
+        {
+          "output_rate_hz": 44100,
+          "sampler_add_per_output_frame": 0.09481859410430839,
+          "expected_sampler_add_per_output_frame": 0.18963718820861677,
+          "effective_source_rate_hz": 4181.5,
+          "rate_ratio_vs_c5speed": 0.5,
+          "cents_deviation": -1200
+        }
+      ]
+    },
+    "comparison": {
+      "block_boundary_frame": 16384,
+      "frames": 17000,
+      "channels": 2,
+      "max_abs_error": 1.2791748046875,
+      "mismatched_frames": 16966,
+      "mismatched_channel_samples": 32932,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.28125,
+          0.21875
+        ],
+        "got_normalized": [
+          -0.28125,
+          0.03125
+        ],
+        "abs_error": [
+          0,
+          0.1875
+        ]
+      },
+      "boundary_window": [
+        {
+          "n": 16380,
+          "want_normalized": [
+            -0.21875,
+            0.21875
+          ],
+          "got_normalized": [
+            -0.3848876953125,
+            -0.3848876953125
+          ],
+          "max_abs_error": 0.6036376953125
+        },
+        {
+          "n": 16381,
+          "want_normalized": [
+            -0.1875,
+            0.1875
+          ],
+          "got_normalized": [
+            -0.3848876953125,
+            -0.3848876953125
+          ],
+          "max_abs_error": 0.5723876953125
+        },
+        {
+          "n": 16382,
+          "want_normalized": [
+            -0.15625,
+            0.15625
+          ],
+          "got_normalized": [
+            -0.3848876953125,
+            -0.3848876953125
+          ],
+          "max_abs_error": 0.5411376953125
+        },
+        {
+          "n": 16383,
+          "want_normalized": [
+            -0.125,
+            0.125
+          ],
+          "got_normalized": [
+            -0.3848876953125,
+            -0.3848876953125
+          ],
+          "max_abs_error": 0.5098876953125
+        },
+        {
+          "n": 16384,
+          "want_normalized": [
+            -0.09375,
+            0.09375
+          ],
+          "got_normalized": [
+            -0.3848876953125,
+            -0.3848876953125
+          ],
+          "max_abs_error": 0.4786376953125
+        },
+        {
+          "n": 16385,
+          "want_normalized": [
+            -0.0625,
+            0.0625
+          ],
+          "got_normalized": [
+            -0.1817626953125,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.1541748046875
+        },
+        {
+          "n": 16386,
+          "want_normalized": [
+            -0.03125,
+            0.03125
+          ],
+          "got_normalized": [
+            0.2166748046875,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.2479248046875
+        },
+        {
+          "n": 16387,
+          "want_normalized": [
+            0,
+            0
+          ],
+          "got_normalized": [
+            0.2166748046875,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.2166748046875
+        },
+        {
+          "n": 16388,
+          "want_normalized": [
+            0.03125,
+            -0.03125
+          ],
+          "got_normalized": [
+            0.2166748046875,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.2479248046875
+        },
+        {
+          "n": 16389,
+          "want_normalized": [
+            0.0625,
+            -0.0625
+          ],
+          "got_normalized": [
+            0.2166748046875,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.2791748046875
+        },
+        {
+          "n": 16390,
+          "want_normalized": [
+            0.09375,
+            -0.09375
+          ],
+          "got_normalized": [
+            0.2166748046875,
+            0.2166748046875
+          ],
+          "max_abs_error": 0.3104248046875
+        }
+      ],
+      "trace_csv": "diagnostics/out-fixed/traces/16bit-17000f-it215-2ch.csv"
+    },
+    "normalization_native_feature": {
+      "feature": "feature.UseNativeSampleFormat(true)",
+      "sample_format": "8",
+      "sample_length_frames": 17000,
+      "sample_channels": 2,
+      "max_abs_error_vs_canonical_normalized": 1.2791748046875,
+      "mismatched_frames": 16966,
+      "first_mismatch": {
+        "n": 0,
+        "want_normalized": [
+          -0.28125,
+          0.21875
+        ],
+        "got_normalized": [
+          -0.28125,
+          0.03125
+        ],
+        "abs_error": [
+          0,
+          0.1875
+        ]
+      }
+    },
+    "render_position_stage": {
+      "output_rate_hz": 8363,
+      "output_frames_in_first_tick": 167,
+      "render_completed_without_panic": true
+    }
+  }
+]

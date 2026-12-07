@@ -1,0 +1,145 @@
+id,bit_depth,frames,channels,encoding,tracker_version,it_file_sha256,parser_data_len,payload_len,parser_prefix_matches,converted_rate_hz,rate_ratio_vs_c5,cents_deviation_at_8363_output,internal_length,internal_channels,internal_format,max_abs_error,mismatched_frames,mismatched_channel_samples,first_mismatch_n,trace_csv,error,panic
+8bit-33000f-raw-1ch,8,33000,1,raw,0x0214,bed9ff3adcc4e565d3597817b09bddb1161a6935595d91ce872762f126808469,33000,33000,true,8363,1,0,33000,1,1,0,0,0,,diagnostics/out/traces/8bit-33000f-raw-1ch.csv,,
+8bit-33000f-raw-2ch,8,33000,2,raw,0x0214,4d0fbd0f0c943cda805edd47c92a4a18e326916b19881a5497911cf71c1b1491,66000,66000,true,4181.5,0.5,-1200,33000,2,1,0.125,32933,62124,0,diagnostics/out/traces/8bit-33000f-raw-2ch.csv,,
+8bit-33000f-it214-1ch,8,33000,1,it214,0x0214,f7d7f86dbe8d9e1a8c0ea3b9a70c571c6bae983a50a01e85151d8efb26ae1f9d,33000,12165,true,8363,1,0,33000,1,1,0.015625,232,232,32768,diagnostics/out/traces/8bit-33000f-it214-1ch.csv,,
+8bit-33000f-it214-2ch,8,33000,2,it214,0x0214,,,,,,,,,,,,,,,,,"Illegal bit width 244 for 8-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48
+panic({0x5c59e0?, 0x1065eb500030?})
+	/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a
+github.com/gotracker/playback/format/it/load.uncompress8IT214({0x1065eb29c000, 0x101d0, 0x101d0})
+	/workspace/format/it/load/instrument.go:575 +0x3a8
+github.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x1065eb2b8000?, 0x1065eb2b6000, 0x1065eb6ce070, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/instrument.go:426 +0x49a
+github.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x1065eb388000, {0x646008, 0x82c890}, {0x1065eb6ce070, 0x1, 0x101d0}, {0x1, 0x0, 0x0}, 0x1065eb80e210?, ...)
+	/workspace/format/it/load/instrument.go:211 +0x712
+github.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x1065eb17c180, {0x0, 0x0, 0x0}, 0x1)
+	/workspace/format/it/load/itformat.go:166 +0xc1a
+github.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x3?, 0x1065eb80e060?})
+	/workspace/format/it/load/itformat.go:96 +0x99
+github.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x1065eb80e060?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/itformat.go:286 +0x55
+github.com/gotracker/playback/format/common.Load(...)
+	/workspace/format/common/loadformat.go:13
+github.com/gotracker/playback/format/it/load.IT(...)
+	/workspace/format/it/load/load.go:13
+github.com/gotracker/playback/format/it.format.LoadFromReader(...)
+	/workspace/format/it/it.go:40
+main.runCase({{0x1065eb0c4120, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14
+main.runCaseSafe({{0x1065eb0c4120, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5
+main.main()
+	/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c
+"
+8bit-33000f-it215-1ch,8,33000,1,it215,0x0215,a02553e4b49dbb1bb1297d5764eed38a91b3cdf6295e7ed528c7d20dbc2d890e,33000,9126,true,8363,1,0,33000,1,1,0.078125,31262,31262,1,diagnostics/out/traces/8bit-33000f-it215-1ch.csv,,
+8bit-33000f-it215-2ch,8,33000,2,it215,0x0215,,,,,,,,,,,,,,,,,"Illegal bit width 129 for 8-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48
+panic({0x5c59e0?, 0x1065eb5000e0?})
+	/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a
+github.com/gotracker/playback/format/it/load.uncompress8IT214({0x1065eb292000, 0x101d0, 0x101d0})
+	/workspace/format/it/load/instrument.go:575 +0x3a8
+github.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x1065eb2b81e0?, 0x1065eb2b6280, 0x1065eb6ce1c0, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/instrument.go:426 +0x49a
+github.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x1065eb5f2500, {0x646008, 0x82c890}, {0x1065eb6ce1c0, 0x1, 0x101d0}, {0x1, 0x0, 0x0}, 0x1065eb80e810?, ...)
+	/workspace/format/it/load/instrument.go:211 +0x712
+github.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x1065eb17c600, {0x0, 0x0, 0x0}, 0x1)
+	/workspace/format/it/load/itformat.go:166 +0xc1a
+github.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x5f8f20?, 0xe2ba2106477a2c01?})
+	/workspace/format/it/load/itformat.go:96 +0x99
+github.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x1065eb80e660?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/itformat.go:286 +0x55
+github.com/gotracker/playback/format/common.Load(...)
+	/workspace/format/common/loadformat.go:13
+github.com/gotracker/playback/format/it/load.IT(...)
+	/workspace/format/it/load/load.go:13
+github.com/gotracker/playback/format/it.format.LoadFromReader(...)
+	/workspace/format/it/it.go:40
+main.runCase({{0x1065eb0c4150, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9f3, 0x5}, 0x20ab, 0x215}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14
+main.runCaseSafe({{0x1065eb0c4150, 0x15}, 0x8, 0x80e8, 0x2, {0x62d9f3, 0x5}, 0x20ab, 0x215}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5
+main.main()
+	/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c
+"
+16bit-17000f-raw-1ch,16,17000,1,raw,0x0214,a7a1ea5a24df6ae08e925989eb946ebc2f508f626b0541924d4bcb5e3fc53226,34000,34000,true,8363,1,0,17000,1,3,0,0,0,,diagnostics/out/traces/16bit-17000f-raw-1ch.csv,,
+16bit-17000f-raw-2ch,16,17000,2,raw,0x0214,afec4d75bc50da0e8a561ab610cf87185e0d320093e55aff913f9162fcb49812,68000,68000,true,4181.5,0.5,-1200,17000,2,3,0.5,16966,32004,0,diagnostics/out/traces/16bit-17000f-raw-2ch.csv,,
+16bit-17000f-it214-1ch,16,17000,1,it214,0x0214,21b84ec8c262c8636da5107e5b931f146266a5775c43b0dd7f3514616b489afa,34000,29089,true,8363,1,0,17000,1,3,1.125,17000,17000,0,diagnostics/out/traces/16bit-17000f-it214-1ch.csv,,
+16bit-17000f-it214-2ch,16,17000,2,it214,0x0214,,,,,,,,,,,,,,,,,"Illegal bit width 25 for 16-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48
+panic({0x5c59e0?, 0x1065eb500040?})
+	/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a
+github.com/gotracker/playback/format/it/load.uncompress16IT214({0x1065eb280000, 0x109a0, 0x109a0}, 0x0)
+	/workspace/format/it/load/instrument.go:685 +0x3d9
+github.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x1065eb20a000?, 0x1065eb1fe000, 0x1065eb7e61c0, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/instrument.go:424 +0x487
+github.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x1065eb2b0500, {0x646008, 0x82c890}, {0x1065eb7e61c0, 0x1, 0x109a0}, {0x1, 0x0, 0x0}, 0x1065eb15acc0?, ...)
+	/workspace/format/it/load/instrument.go:211 +0x712
+github.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x1065eb17c300, {0x0, 0x0, 0x0}, 0x1)
+	/workspace/format/it/load/itformat.go:166 +0xc1a
+github.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x5f8f20?, 0x89ba8019528a7901?})
+	/workspace/format/it/load/itformat.go:96 +0x99
+github.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x1065eb15aab0?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/itformat.go:286 +0x55
+github.com/gotracker/playback/format/common.Load(...)
+	/workspace/format/common/loadformat.go:13
+github.com/gotracker/playback/format/it/load.IT(...)
+	/workspace/format/it/load/load.go:13
+github.com/gotracker/playback/format/it.format.LoadFromReader(...)
+	/workspace/format/it/it.go:40
+main.runCase({{0x1065eb0c41b0, 0x16}, 0x10, 0x4268, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14
+main.runCaseSafe({{0x1065eb0c41b0, 0x16}, 0x10, 0x4268, 0x2, {0x62d9ee, 0x5}, 0x20ab, 0x214}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5
+main.main()
+	/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c
+"
+16bit-17000f-it215-1ch,16,17000,1,it215,0x0215,9adb4df4f7f4675052a25cd252bdc9adaf17066eafedb55685387f877ad34256,34000,7844,true,8363,1,0,17000,1,3,1.25,17000,17000,0,diagnostics/out/traces/16bit-17000f-it215-1ch.csv,,
+16bit-17000f-it215-2ch,16,17000,2,it215,0x0215,,,,,,,,,,,,,,,,,"Illegal bit width 193 for 16-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/audit.go:138 +0x48
+panic({0x5c59e0?, 0x1065eb0ce010?})
+	/usr/lib/go-1.26/src/runtime/panic.go:860 +0x13a
+github.com/gotracker/playback/format/it/load.uncompress16IT214({0x1065eb3f2000, 0x109a0, 0x109a0}, 0x0)
+	/workspace/format/it/load/instrument.go:685 +0x3d9
+github.com/gotracker/playback/format/it/load.addSampleInfoToConvertedInstrument[...](0x1065eb20a1e0?, 0x1065eb1fe280, 0x1065eb6ce2a0, 0x11, {0x0?, 0x0?, 0x0?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/instrument.go:424 +0x487
+github.com/gotracker/playback/format/it/load.convertITInstrumentToInstrument[...](0x1065eb1dca00, {0x646008, 0x82c890}, {0x1065eb6ce2a0, 0x1, 0x109a0}, {0x1, 0x0, 0x0}, 0x1065eb15af30?, ...)
+	/workspace/format/it/load/instrument.go:211 +0x712
+github.com/gotracker/playback/format/it/load.convertItFileToTypedSong[...](0x1065eb17c600, {0x0, 0x0, 0x0}, 0x1)
+	/workspace/format/it/load/itformat.go:166 +0xc1a
+github.com/gotracker/playback/format/it/load.convertItFileToSong(0x63da18?, {0x0?, 0x5f8f20?, 0x91837b0c9028e801?})
+	/workspace/format/it/load/itformat.go:96 +0x99
+github.com/gotracker/playback/format/it/load.readIT({0x63da18?, 0x1065eb15ad80?}, {0x0, 0x0, 0x0})
+	/workspace/format/it/load/itformat.go:286 +0x55
+github.com/gotracker/playback/format/common.Load(...)
+	/workspace/format/common/loadformat.go:13
+github.com/gotracker/playback/format/it/load.IT(...)
+	/workspace/format/it/load/load.go:13
+github.com/gotracker/playback/format/it.format.LoadFromReader(...)
+	/workspace/format/it/it.go:40
+main.runCase({{0x1065eb0c41e0, 0x16}, 0x10, 0x4268, 0x2, {0x62d9f3, 0x5}, 0x20ab, 0x215}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:196 +0xa14
+main.runCaseSafe({{0x1065eb0c41e0, 0x16}, 0x10, 0x4268, 0x2, {0x62d9f3, 0x5}, 0x20ab, 0x215}, {{0x1065eb210000, ...}, ...}, ...)
+	/workspace/diagnostics/itpcm_audit/audit.go:142 +0x1c5
+main.main()
+	/workspace/diagnostics/itpcm_audit/main.go:28 +0x44c
+"

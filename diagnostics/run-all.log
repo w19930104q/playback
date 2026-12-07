@@ -1,0 +1,163 @@
+== Go audit matrix: OpenMPT-style adaptive IT214/IT215 encoder ==
+running 8bit-33000f-raw-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0 mismatchedFrames=0 first=none
+running 8bit-33000f-raw-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=0.125 mismatchedFrames=32933 first=n=0 want=[-0.0703125 0.0546875] got=[-0.0703125 -0.0625]
+running 8bit-33000f-it214-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.015625 mismatchedFrames=232 first=n=32768 want=[0.0234375] got=[0.0390625]
+running 8bit-33000f-it214-2ch ...
+  PANIC: Illegal bit width 244 for 8-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/
+running 8bit-33000f-it215-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.078125 mismatchedFrames=31262 first=n=1 want=[-0.0625] got=[0.0078125]
+running 8bit-33000f-it215-2ch ...
+  PANIC: Illegal bit width 129 for 8-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/
+running 16bit-17000f-raw-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0 mismatchedFrames=0 first=none
+running 16bit-17000f-raw-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=0.5 mismatchedFrames=16966 first=n=0 want=[-0.28125 0.21875] got=[-0.28125 -0.25]
+running 16bit-17000f-it214-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=1.125 mismatchedFrames=17000 first=n=0 want=[-0.28125] got=[0.71875]
+running 16bit-17000f-it214-2ch ...
+  PANIC: Illegal bit width 25 for 16-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/
+running 16bit-17000f-it215-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=1.25 mismatchedFrames=17000 first=n=0 want=[-0.28125] got=[0.71875]
+running 16bit-17000f-it215-2ch ...
+  PANIC: Illegal bit width 193 for 16-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit
+wrote 12 cases to diagnostics/out
+== Independent libopenmpt reference check (adaptive matrix) ==
+PASS 8bit-33000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit/33000/1ch it214 == raw: True
+PASS 8bit/33000/1ch it215 == raw: True
+PASS 8bit/33000/2ch it214 == raw: True
+PASS 8bit/33000/2ch it215 == raw: True
+PASS 16bit/17000/1ch it214 == raw: True
+PASS 16bit/17000/1ch it215 == raw: True
+PASS 16bit/17000/2ch it214 == raw: True
+PASS 16bit/17000/2ch it215 == raw: True
+reference check passed: 12 files, 8 compressed/raw comparisons
+== Go audit matrix: minimal fixed-width block control ==
+running 8bit-33000f-raw-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0 mismatchedFrames=0 first=none
+running 8bit-33000f-raw-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=0.125 mismatchedFrames=32933 first=n=0 want=[-0.0703125 0.0546875] got=[-0.0703125 -0.0625]
+running 8bit-33000f-it214-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.015625 mismatchedFrames=232 first=n=32768 want=[0.0234375] got=[0.0390625]
+running 8bit-33000f-it214-2ch ...
+  PANIC: Illegal bit width 205 for 8-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/
+running 8bit-33000f-it215-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.078125 mismatchedFrames=31262 first=n=1 want=[-0.0625] got=[0.0078125]
+running 8bit-33000f-it215-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=1.07031 mismatchedFrames=32932 first=n=0 want=[-0.0703125 0.0546875] got=[-0.0703125 0.0078125]
+running 16bit-17000f-raw-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0 mismatchedFrames=0 first=none
+running 16bit-17000f-raw-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=0.5 mismatchedFrames=16966 first=n=0 want=[-0.28125 0.21875] got=[-0.28125 -0.25]
+running 16bit-17000f-it214-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.125 mismatchedFrames=615 first=n=16384 want=[-0.09375] got=[-0.21875]
+running 16bit-17000f-it214-2ch ...
+  PANIC: Illegal bit width 64 for 16-bit sample
+
+goroutine 1 [running]:
+runtime/debug.Stack()
+	/usr/lib/go-1.26/src/runtime/debug/stack.go:26 +0x5e
+main.runCaseSafe.func1()
+	/workspace/diagnostics/itpcm_audit/
+running 16bit-17000f-it215-1ch ...
+  rate=8363.000 ratio=1.000000 cents=+0.0 maxErr=0.3125 mismatchedFrames=16104 first=n=1 want=[-0.25] got=[0.03125]
+running 16bit-17000f-it215-2ch ...
+  rate=4181.500 ratio=0.500000 cents=-1200.0 maxErr=1.27917 mismatchedFrames=16966 first=n=0 want=[-0.28125 0.21875] got=[-0.28125 0.03125]
+wrote 12 cases to diagnostics/out-fixed
+== Independent libopenmpt reference check (fixed-width control) ==
+PASS 8bit-33000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit/33000/1ch it214 == raw: True
+PASS 8bit/33000/1ch it215 == raw: True
+PASS 8bit/33000/2ch it214 == raw: True
+PASS 8bit/33000/2ch it215 == raw: True
+PASS 16bit/17000/1ch it214 == raw: True
+PASS 16bit/17000/1ch it215 == raw: True
+PASS 16bit/17000/2ch it214 == raw: True
+PASS 16bit/17000/2ch it215 == raw: True
+reference check passed: 12 files, 8 compressed/raw comparisons
+== Regression tests for the touched conversion areas ==
+ok  	github.com/gotracker/playback/format/it	(cached)
+ok  	github.com/gotracker/playback/format/it/channel	(cached)
+?   	github.com/gotracker/playback/format/it/feature	[no test files]
+ok  	github.com/gotracker/playback/format/it/filter	(cached)
+ok  	github.com/gotracker/playback/format/it/layout	(cached)
+ok  	github.com/gotracker/playback/format/it/load	(cached)
+ok  	github.com/gotracker/playback/format/it/note	(cached)
+ok  	github.com/gotracker/playback/format/it/oscillator	(cached)
+ok  	github.com/gotracker/playback/format/it/panning	(cached)
+ok  	github.com/gotracker/playback/format/it/period	(cached)
+ok  	github.com/gotracker/playback/format/it/settings	(cached)
+ok  	github.com/gotracker/playback/format/it/system	(cached)
+ok  	github.com/gotracker/playback/format/it/voice	(cached)
+ok  	github.com/gotracker/playback/format/it/volume	(cached)
+ok  	github.com/gotracker/playback/voice/pcm	(cached)
+ok  	github.com/gotracker/playback/instrument	(cached)
+ok  	github.com/gotracker/playback/player/feature	(cached)
+
+Diagnostic artifacts:
+  diagnostics/out/reports.json
+  diagnostics/out/summary.csv
+  diagnostics/out/matrix-table.md
+  diagnostics/out/traces/<case>.csv
+  diagnostics/out/files/<case>.it
+  diagnostics/out/payloads/<case>.bin
+  diagnostics/out/openmpt-reference-check.json
+  diagnostics/out-fixed/ (same evidence for the fixed-width control profile)
+
+Full repository test log from this investigation:
+  diagnostics/out/full-tests.log

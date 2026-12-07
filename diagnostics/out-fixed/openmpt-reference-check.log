@@ -1,0 +1,21 @@
+PASS 8bit-33000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 8bit-33000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-raw-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it214-2ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-1ch: decoded 1838 output frames with libopenmpt
+PASS 16bit-17000f-it215-2ch: decoded 1838 output frames with libopenmpt
+PASS 8bit/33000/1ch it214 == raw: True
+PASS 8bit/33000/1ch it215 == raw: True
+PASS 8bit/33000/2ch it214 == raw: True
+PASS 8bit/33000/2ch it215 == raw: True
+PASS 16bit/17000/1ch it214 == raw: True
+PASS 16bit/17000/1ch it215 == raw: True
+PASS 16bit/17000/2ch it214 == raw: True
+PASS 16bit/17000/2ch it215 == raw: True
+reference check passed: 12 files, 8 compressed/raw comparisons

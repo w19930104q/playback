@@ -1,0 +1,60 @@
+=== 16bit-17000f-it214-1ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 16bit-17000f-it214-2ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 16bit-17000f-it215-1ch.it
+Type.......: it (Impulse Tracker 2.15)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 16bit-17000f-it215-2ch.it
+Type.......: it (Impulse Tracker 2.15)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 16bit-17000f-raw-1ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 16bit-17000f-raw-2ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-it214-1ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-it214-2ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-it215-1ch.it
+Type.......: it (Impulse Tracker 2.15)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-it215-2ch.it
+Type.......: it (Impulse Tracker 2.15)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-raw-1ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
+=== 8bit-33000f-raw-2ch.it
+Type.......: it (Impulse Tracker 2.14)
+Duration...: 00:00.120
+Channels...: 1
+Samples....: 1
